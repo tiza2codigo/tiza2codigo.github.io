@@ -13,3 +13,4 @@ p,ul{margin:.75rem 0}li{margin:.35rem 0}
 a{color:var(--azul)}a:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
 .fecha,footer{color:var(--suave)}
 footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--linea);font-size:.95rem}
+.youtube{display:inline-block;margin-left:-34px}.youtube img{display:block}
